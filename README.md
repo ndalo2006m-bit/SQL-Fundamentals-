@@ -59,7 +59,7 @@ The project demonstrated how SQL can be used to retrieve specific information fr
 - [SQL Script](SQL-Fundamentals.sql) – Complete SQL code and queries.
 - [Project Description](SQL-Fundamentals-Project-Description.pdf) – Detailed project overview.
 - [Raw Dataset](SQL-Fundamentals-Raw-Data.csv) – Original employee dataset.
-
+- [Project Gantt Chart](SQL%20FUNDAMENTALS%20-%20GANTT%20CHART.png) – Project phases and timeline.
 ## Conclusion
 
 The project strengthened my understanding of foundational SQL concepts and demonstrated how structured data can be queried to obtain meaningful information. It also provided a foundation for working with more advanced SQL operations and larger datasets in future data analytics projects.
